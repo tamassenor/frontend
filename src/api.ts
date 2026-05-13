@@ -1,6 +1,6 @@
 import type { EventDetails, EventListItem } from "./types";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "http://localhost:5063";
 
 export async function getEvents(): Promise<EventListItem[]> {
     const response = await fetch(`${API_BASE_URL}/api/events`);
